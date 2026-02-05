@@ -1,4 +1,4 @@
-# Manual de Usuario - MoMo´s Bar
+# 1. Manual de Usuario - MoMo´s Bar
 
 | Información | Detalle |
 | :--- | :--- |
