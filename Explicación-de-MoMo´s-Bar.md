@@ -1,6 +1,6 @@
 **MoMo’s Bar** es una app diseñada para la gestión de los pedidos del **MoMo’s Bar**. Su objetivo principal es digitalizar la toma de comandas, permitiendo un control de los productos consumidos, las cantidades y el cálculo automático de los importes totales.
 
-##2. Pantallas y sus acciones
+## 2. Pantallas y sus acciones
 
 ### Pantalla Principal. Visualización de Pedidos
 Al iniciar la aplicación, el usuario accede a la **Pantalla Principal**. Aquí se muestra un listado de todos los pedidos activos. Cada tarjeta del listado resume:
