@@ -10,6 +10,7 @@ Modelos y viewModels comentados correctamente y de forma clara, los widgets y vi
 
 ## 3. Añadir tooltips, validaciones y snackbars en la aplicación
 Bastantes Tooltips y SnackBars de confirmación o si falta algo, pequeño fallo en añadir productos que si añades muchos las SnackBar quedan ahi a cañon hasta que se acaban.
+
 Falta validación a la hora de introducir el nombre de la mesa.
 
 ## 4. Manual de usuario
@@ -27,7 +28,8 @@ El repositorio ha sido creado y el README es escaso en cuanto a tecnologías usa
 Modelos y viewModels y views comentados correctamente y de forma clara.
 
 ## 3. Añadir tooltips, validaciones y snackbars en la aplicación
-Bastantes Tooltips y SnackBars de confirmación o si falta algo.
+Bastantes Tooltips y SnackBars de confirmación o de falta de datos.
+
 Falta validación a la hora de introducir el nombre de la mesa.
 
 ## 4. Manual de usuario
