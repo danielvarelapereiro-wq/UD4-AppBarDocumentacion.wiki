@@ -5,6 +5,6 @@
  - 2.2. [Pantalla Crear Pedido](https://github.com/danielvarelapereiro-wq/UD4-AppBarDocumentacion/wiki/Explicaci%C3%B3n-de-MoMo%C2%B4s-Bar#pantalla-crear-pedido) 
  - 2.3. [Pantalla Productos](https://github.com/danielvarelapereiro-wq/UD4-AppBarDocumentacion/wiki/Explicaci%C3%B3n-de-MoMo%C2%B4s-Bar#pantalla-productos)
  - 2.4. [Pantalla Ver Resumen](https://github.com/danielvarelapereiro-wq/UD4-AppBarDocumentacion/wiki/Explicaci%C3%B3n-de-MoMo%C2%B4s-Bar#pantalla-resumen-pedido)
-3. [Manual de Despliegue](#4-preguntas-frecuentes)
+3. [Manual de Despliegue](https://github.com/danielvarelapereiro-wq/UD4-AppBarDocumentacion/wiki/Manual-de-Despliegue#gu%C3%ADa-de-despliegue-de-momos-bar)
 4. [Preguntas Frecuentes (FAQ)](https://github.com/danielvarelapereiro-wq/UD4-AppBarDocumentacion/wiki/Preguntas-Frecuentes#preguntas-frecuentes-faq)
 5. [Contacto y Soporte](https://github.com/danielvarelapereiro-wq/UD4-AppBarDocumentacion/wiki/Contacto-y-Soporte#5-contacto-y-soporte)
